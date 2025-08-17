@@ -1,4 +1,4 @@
-minimum_number, maximum_number, hidden_number = 1, 100
+minimum_number, maximum_number = 1, 100
 hidden_number = rand(minimum_number..maximum_number)
 number_of_tries = 7
 
